@@ -1,0 +1,20 @@
+{
+  "schema_version": "zcg-template-v1",
+  "name": "universal-base",
+  "kind": "human-stack",
+  "stack_group": "human-stack",
+  "extends": null,
+  "target_role": "workstation",
+  "description": "Universal Zero-Cloud Antigravity cognitive, modular, verification, and commit baseline.",
+  "associated_global_skills": [
+    "sopen",
+    "continue",
+    "sclose",
+    "review",
+    "enrich"
+  ],
+  "recommended_surface_bindings": [],
+  "reconciled_upstream_sha256": {
+    "universal-base.md": "0f165a893aa726703de695a91dbf318c10140455c46e52ba08af2c6c876454e2"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "zcg-template-v1",
+  "name": "knowledge-wiki",
+  "display_name": "Knowledge Wiki",
+  "kind": "plugin-stack",
+  "stack_group": "plugin-stack",
+  "extends": "scientific-methodology",
+  "target_role": "knowledge",
+  "description": "Composable Epistemic Knowledge & Wiki plugin delivering E3..E0 documentation browsing, citation_receipt provenance, and mounted corpora filtering.",
+  "runtime_service": {
+    "service_id": "knowledge-wiki",
+    "framework": "zero-build-html-cockpit",
+    "bound_surfaces": [
+      "surfaces/web/",
+      "surfaces/data/"
+    ],
+    "healthcheck_endpoint": "/healthz",
+    "enabled_modules": [
+      "docs_reader"
+    ],
+    "web_assets": {
+      "templates_dir": "web/templates",
+      "static_dir": "web/static"
+    },
+    "delivery_channel": {
+      "protocol": "python314-native-asgi",
+      "zones": [
+        "Z1",
+        "Z2",
+        "Z3",
+        "Z4"
+      ],
+      "default_tier": "T1",
+      "latency_budget_ms": 200,
+      "http_poll_stop_status": 286,
+      "telemetry_sink": ".zcg/state/audit"
+    }
+  },
+  "recommended_surface_bindings": [],
+  "reconciled_upstream_sha256": {
+    "knowledge-wiki.md": "0c78037a22f6d3150e397ea1fa809599cd90d14cdbfab68580c3e37328380ebf"
+  }
+}

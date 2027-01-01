@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.agents/assets/
+.agents/plugins/
+.agents/plugins.json
+.agents/antigravity-permissions.json
+.agents/sidecar.json
+.agents/skills.json
+.agents/LAYER_LINEAGE.md
+.workstation-state.json
+.zcg/
+surfaces/
+exports/
